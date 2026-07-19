@@ -4,6 +4,7 @@ This project demonstrates a fully serverless, production-grade Data Engineering 
 
 ## 🏗️ Architecture Diagram
 `S3 (Raw CSV) ➔ AWS Glue (PySpark ETL) ➔ S3 (Cleaned Parquet) ➔ AWS Glue Crawler ➔ Amazon Athena (SQL Analytics)`
+
 <img width="1408" height="768" alt="Spotify_arch" src="https://github.com/user-attachments/assets/69b2bd94-8160-4c9b-997d-1722bc6ec574" />
 
 ## 🚀 Key Features
